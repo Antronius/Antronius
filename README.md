@@ -1,6 +1,4 @@
-- 👋 Hi, I’m @Antronius
-- 👀 I’m interested in The Simpsons
-- 😄 Pronouns: He/Him
+- I'm just Antronius.
 
 <!---
 Antronius/Antronius is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
